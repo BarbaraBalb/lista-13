@@ -1,0 +1,15 @@
+#criacao {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.minha-caixa {
+    width: 100px;
+    height: 100px;
+    background-color: #4804a7;  
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* cria um efeito de sombra, ou que o objeto esá flutuando na pagina*/
+    margin: 10px;
+}

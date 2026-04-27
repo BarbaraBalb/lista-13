@@ -1,0 +1,10 @@
+li {
+    padding: 8px;
+    cursor: pointer;
+    list-style: none; /* remove as bolinhas da ul */
+    transition: color 0.2s;  /* Deixa a mudança de cor suave */
+}
+
+li:hover {
+    color: red;
+}
